@@ -1,0 +1,13 @@
+{
+  "name": "wiki-queue-dashboard",
+  "version": "1.0.0",
+  "description": "Self-building knowledge wiki pipeline with local LLM",
+  "main": "wiki-queue-server.js",
+  "scripts": {
+    "start": "node wiki-queue-server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "license": "MIT"
+}
